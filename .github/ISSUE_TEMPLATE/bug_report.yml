@@ -1,0 +1,36 @@
+name: Problem report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include passwords, access tokens, store credentials or private customer data."
+  - type: input
+    id: version
+    attributes:
+      label: Version and build
+      description: Help → About shows both (for example 0.0.2, build abc1234.ci42)
+    validations:
+      required: true
+  - type: dropdown
+    id: copy
+    attributes:
+      label: Installed or portable
+      options: [Installed, Portable]
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Error messages and screenshots help. startup-error.txt in your data folder, if present.
+    validations:
+      required: true
